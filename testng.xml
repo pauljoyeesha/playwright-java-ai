@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="AI QA Test Suite" verbose="1">
+
+  <test name="Module 2 - Login Tests">
+    <classes>
+      <class name="com.qaai.tests.LoginTest"/>
+    </classes>
+  </test>
+
+  <test name="Module 3 - Page Object Model">
+    <classes>
+      <class name="com.qaai.tests.LoginPOMTest"/>
+    </classes>
+  </test>
+
+  <test name="Module 4 - Data Driven">
+    <classes>
+      <class name="com.qaai.tests.LoginDataDrivenTest"/>
+    </classes>
+  </test>
+
+  <test name="Module 5 - API Tests">
+    <classes>
+      <class name="com.qaai.tests.APITest"/>
+    </classes>
+  </test>
+
+  <test name="Module 6 - AI Integration">
+    <classes>
+      <class name="com.qaai.tests.AITestGeneratorTest"/>
+    </classes>
+  </test>
+
+  <test name="Module 7 - Self Healing">
+    <classes>
+      <class name="com.qaai.tests.SelfHealingTest"/>
+    </classes>
+  </test>
+
+</suite>
